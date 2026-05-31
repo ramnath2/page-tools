@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Page Tools — Chrome Extension</title>
+    <meta
+      name="description"
+      content="Highlight text, save notes, capture screenshots, and organize everything in folders. All data stays on your device."
+    />
+    <style>
+      :root {
+        color-scheme: light dark;
+        --bg: #f8fafc;
+        --card: #ffffff;
+        --text: #0f172a;
+        --muted: #64748b;
+        --accent: #2563eb;
+        --border: #e2e8f0;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #0b0d12;
+          --card: #12151c;
+          --text: #e5e7eb;
+          --muted: #94a3b8;
+          --accent: #60a5fa;
+          --border: #1f2430;
+        }
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+        background: var(--bg);
+        color: var(--text);
+        line-height: 1.6;
+      }
+      main {
+        max-width: 760px;
+        margin: 0 auto;
+        padding: 48px 20px 64px;
+      }
+      .hero {
+        display: flex;
+        gap: 20px;
+        align-items: center;
+        margin-bottom: 32px;
+      }
+      .hero img {
+        width: 96px;
+        height: 96px;
+        border-radius: 20px;
+        box-shadow: 0 12px 32px rgba(37, 99, 235, 0.25);
+      }
+      h1 {
+        margin: 0 0 8px;
+        font-size: 2rem;
+        line-height: 1.2;
+      }
+      .tagline {
+        margin: 0;
+        color: var(--muted);
+        font-size: 1.05rem;
+      }
+      .card {
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 16px;
+        padding: 24px;
+        margin-bottom: 20px;
+      }
+      ul {
+        padding-left: 1.2rem;
+      }
+      a {
+        color: var(--accent);
+      }
+      footer {
+        margin-top: 32px;
+        font-size: 0.95rem;
+        color: var(--muted);
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <div class="hero">
+        <img src="icon128.png" alt="Page Tools icon" width="96" height="96" />
+        <div>
+          <h1>Page Tools</h1>
+          <p class="tagline">
+            Highlight, save, and organize web content — privately on your device.
+          </p>
+        </div>
+      </div>
+
+      <section class="card">
+        <h2>Features</h2>
+        <ul>
+          <li>Highlight text with saved notes</li>
+          <li>Save selected text into custom folders</li>
+          <li>Capture screenshots of the visible tab</li>
+          <li>Search, export, and manage your library</li>
+          <li>Set a default folder per website</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>Privacy</h2>
+        <p>
+          Page Tools stores your data locally in Chrome. Nothing is sent to external
+          servers. Read the full
+          <a href="privacy-policy.html">privacy policy</a>.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>Support</h2>
+        <p>
+          Questions or feedback:
+          <a href="mailto:ramnath25@gmail.com">ramnath25@gmail.com</a>
+        </p>
+      </section>
+
+      <footer>
+        <p>Page Tools Chrome Extension</p>
+      </footer>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,124 @@
+.page-tools-highlight {
+  border-radius: 2px;
+  padding: 0 1px;
+  cursor: help;
+}
+
+.page-tools-toolbar {
+  position: absolute;
+  z-index: 2147483646;
+  display: flex;
+  gap: 6px;
+  padding: 6px;
+  border-radius: 10px;
+  background: #0f1115;
+  border: 1px solid #2a2f3a;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+}
+
+.page-tools-toolbar button {
+  border: none;
+  border-radius: 8px;
+  padding: 8px 10px;
+  font: 600 12px/1 system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  cursor: pointer;
+  background: #3b82f6;
+  color: #fff;
+}
+
+.page-tools-toolbar button[data-action="cancel"] {
+  background: #2a2f3a;
+  color: #e8eaed;
+  min-width: 32px;
+}
+
+.page-tools-dialog-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 2147483647;
+  display: grid;
+  place-items: center;
+  background: rgba(0, 0, 0, 0.45);
+}
+
+.page-tools-dialog {
+  width: min(420px, calc(100vw - 24px));
+  padding: 16px;
+  border-radius: 14px;
+  background: #0f1115;
+  color: #e8eaed;
+  border: 1px solid #2a2f3a;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.45);
+  font: 14px/1.4 system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+}
+
+.page-tools-dialog h2 {
+  margin: 0 0 10px;
+  font-size: 16px;
+}
+
+.page-tools-preview {
+  margin: 0 0 12px;
+  padding: 10px;
+  border-radius: 8px;
+  background: #171a21;
+  color: #cbd5e1;
+  font-size: 12px;
+  word-break: break-word;
+}
+
+.page-tools-field {
+  display: grid;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+
+.page-tools-field span {
+  font-size: 12px;
+  color: #9aa0a6;
+}
+
+.page-tools-field input,
+.page-tools-field select,
+.page-tools-field textarea {
+  width: 100%;
+  border: 1px solid #2a2f3a;
+  border-radius: 8px;
+  padding: 8px 10px;
+  background: #171a21;
+  color: #e8eaed;
+  font: inherit;
+}
+
+.page-tools-dialog-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.page-tools-btn-primary,
+.page-tools-btn-secondary {
+  border: none;
+  border-radius: 8px;
+  padding: 8px 12px;
+  font: 600 13px/1 system-ui, sans-serif;
+  cursor: pointer;
+}
+
+.page-tools-btn-primary {
+  background: #3b82f6;
+  color: #fff;
+}
+
+.page-tools-btn-secondary {
+  background: #2a2f3a;
+  color: #e8eaed;
+}
+
+.page-tools-dialog-status {
+  min-height: 18px;
+  margin: 8px 0 0;
+  font-size: 12px;
+  color: #fca5a5;
+}

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Page Tools</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>Page Tools</h1>
+        <p class="subtitle">Tools for the current tab</p>
+      </header>
+
+      <section class="page-info">
+        <p id="page-title" class="page-title">Loading…</p>
+        <p id="page-url" class="page-url"></p>
+      </section>
+
+      <section class="section">
+        <h2 class="section-title">Save & capture</h2>
+        <label class="field">
+          <span>Save to folder</span>
+          <select id="folder-select">
+            <option value="">Loading folders…</option>
+          </select>
+        </label>
+        <input id="new-folder-name" class="text-input" type="text" placeholder="Or type a new folder name" />
+        <label class="toggle site-default">
+          <input type="checkbox" id="remember-site-folder" />
+          <span>Use selected folder as default for this site</span>
+        </label>
+        <p id="site-default-hint" class="hint"></p>
+        <textarea id="save-note" class="text-input" rows="2" placeholder="Note (optional)"></textarea>
+        <div class="actions">
+          <button id="save-selection-btn" type="button">Save selected text</button>
+          <button id="highlight-selection-btn" type="button">Highlight & save</button>
+          <button id="screenshot-btn" type="button">Capture screenshot</button>
+          <button id="open-library-btn" type="button" class="secondary">Open library</button>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2 class="section-title">Display</h2>
+        <div class="controls">
+          <label class="toggle">
+            <input type="checkbox" id="dark-mode" />
+            <span>Dark mode</span>
+          </label>
+          <label class="toggle">
+            <input type="checkbox" id="readability" />
+            <span>Readability mode</span>
+          </label>
+        </div>
+      </section>
+
+      <section class="actions compact">
+        <button id="copy-url" type="button" class="secondary">Copy page URL</button>
+        <button id="copy-title" type="button" class="secondary">Copy page title</button>
+      </section>
+
+      <p id="status" class="status" aria-live="polite"></p>
+    </main>
+
+    <script src="popup.js"></script>
+  </body>
+</html>

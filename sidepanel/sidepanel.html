@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Page Tools Library</title>
+    <link rel="stylesheet" href="sidepanel.css" />
+  </head>
+  <body>
+    <div class="layout">
+      <aside class="folders-pane">
+        <header class="pane-header">
+          <h1>Library</h1>
+          <button id="create-folder-btn" type="button" title="New folder">+</button>
+        </header>
+        <label class="search-field">
+          <span>Search all folders</span>
+          <input id="search-input" type="search" placeholder="Text, notes, URLs…" />
+        </label>
+        <ul id="folder-list" class="folder-list"></ul>
+      </aside>
+
+      <main class="items-pane">
+        <header class="pane-header items-header">
+          <div>
+            <h2 id="active-folder-name">Select a folder</h2>
+            <p id="active-folder-meta" class="meta"></p>
+          </div>
+          <div id="folder-actions" class="folder-actions hidden">
+            <button id="export-json-btn" type="button" class="secondary">Export JSON</button>
+            <button id="export-md-btn" type="button" class="secondary">Export Markdown</button>
+            <button id="rename-folder-btn" type="button">Rename</button>
+            <button id="delete-folder-btn" type="button" class="danger">Delete</button>
+          </div>
+        </header>
+
+        <div id="search-results-header" class="search-results-header hidden">
+          <h2>Search results</h2>
+          <p id="search-results-meta" class="meta"></p>
+        </div>
+
+        <div id="empty-state" class="empty-state">
+          Create or select a folder to view saved highlights, text, and screenshots.
+        </div>
+
+        <ul id="item-list" class="item-list hidden"></ul>
+      </main>
+    </div>
+
+    <dialog id="folder-dialog">
+      <form method="dialog" id="folder-form">
+        <h3 id="folder-dialog-title">New folder</h3>
+        <input id="folder-name-input" type="text" required maxlength="80" placeholder="Folder name" />
+        <div class="dialog-actions">
+          <button type="button" id="folder-cancel-btn" class="secondary">Cancel</button>
+          <button type="submit" class="primary">Save</button>
+        </div>
+      </form>
+    </dialog>
+
+    <dialog id="item-dialog">
+      <form method="dialog" id="item-form">
+        <h3>Edit saved item</h3>
+        <label>
+          <span>Text</span>
+          <textarea id="item-text-input" rows="4"></textarea>
+        </label>
+        <label>
+          <span>Note</span>
+          <textarea id="item-note-input" rows="3"></textarea>
+        </label>
+        <label>
+          <span>Move to folder</span>
+          <select id="item-folder-select"></select>
+        </label>
+        <div class="dialog-actions">
+          <button type="button" id="item-cancel-btn" class="secondary">Cancel</button>
+          <button type="submit" class="primary">Save changes</button>
+        </div>
+      </form>
+    </dialog>
+
+    <script src="sidepanel.js"></script>
+  </body>
+</html>
